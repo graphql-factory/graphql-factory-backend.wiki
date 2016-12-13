@@ -1,0 +1,3 @@
+Welcome to the graphql-factory-backend wiki!
+
+Documentation in progress...
