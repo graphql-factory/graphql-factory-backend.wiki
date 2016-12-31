@@ -96,3 +96,45 @@ const Bookmark = {
   }
 }
 ```
+
+##### belongsTo
+
+```js
+const Group = {
+  fields: {
+    id: {
+      type: 'String',
+      primary: true
+    },
+    name: {
+      type: 'String',
+      nullable: false
+    },
+    owner: {
+      type: 'Person'
+    }
+  }
+}
+const Person = {
+  fields: {
+    id: {
+      type: 'String',
+      primary: true
+    },
+    name: {
+      type: 'String',
+      nullable: false
+    },
+    group: {
+      type: 'String'
+      belongsTo: {
+        Group: {
+          owner: {
+            foreignKey: 'id'
+          }
+        }
+      }
+    }
+  }
+}
+```
